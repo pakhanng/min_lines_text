@@ -1,0 +1,30 @@
+name: min_lines_text
+description: >-
+  A Text widget with minLines. Reserves the height of N lines however short
+  the content is, so cards and list items with titles of different lengths line up.
+version: 1.0.0
+repository: https://github.com/pakhanng/min_lines_text
+issue_tracker: https://github.com/pakhanng/min_lines_text/issues
+
+screenshots:
+  - description: Cards with Text have different heights; with MinLinesText they line up.
+    path: doc/comparison.png
+
+topics:
+  - text
+  - widget
+  - layout
+  - ui
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
